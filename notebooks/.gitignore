@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+logs/
+kaggle.json
+.env
+*.zip
+*.parquet
